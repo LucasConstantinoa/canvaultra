@@ -1,0 +1,6 @@
+{
+  "name": "Pack Canva Ultra",
+  "description": "A high-conversion landing page for premium Canva templates with advanced GSAP and Motion animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
